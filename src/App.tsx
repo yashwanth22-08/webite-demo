@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
-import Galaxy from './components/Galaxy';
+import Lightfall from './components/ReactBits/Lightfall';
+import CursorGrid from './components/ReactBits/CursorGrid';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
 import { ServicesSection } from './components/ServicesSection';
@@ -124,25 +125,47 @@ export default function App() {
   };
 
   return (
-    <div className="relative min-h-screen bg-[#050505] text-white flex flex-col font-sans selection:bg-indigo-500/30 selection:text-indigo-200">
-      {/* Interactive Galaxy Background from React Bits */}
-      <div className="fixed inset-0 z-0 pointer-events-none overflow-hidden" aria-hidden="true">
-        <Galaxy
-          focal={[0.5, 0.5]}
-          density={1.2}
-          starSpeed={0.4}
-          speed={0.8}
-          glowIntensity={0.5}
-          saturation={0.8}
-          hueShift={240}
-          twinkleIntensity={0.5}
-          rotationSpeed={0.06}
-          mouseRepulsion={true}
-          mouseInteraction={true}
-          repulsionStrength={2.2}
-          transparent={true}
-        />
-      </div>
+    <div className="relative min-h-screen bg-[#030308] text-slate-100 flex flex-col font-sans selection:bg-indigo-500/30 selection:text-indigo-200">
+      {/* Dimmed & Tuned Background: Lightfall for Home, CursorGrid for Rest */}
+      {currentPage === 'home' ? (
+        <div className="fixed inset-0 z-0 pointer-events-none overflow-hidden" aria-hidden="true">
+          <Lightfall
+            colors={['#80a8f0', '#5035cc', '#c060d0']}
+            backgroundColor="#030308"
+            speed={0.5}
+            streakCount={6}
+            streakWidth={0.9}
+            streakLength={0.8}
+            glow={0.4}
+            density={0.7}
+            twinkle={0.8}
+            zoom={2}
+            backgroundGlow={0.25}
+            opacity={0.7}
+            mouseInteraction={true}
+            mouseStrength={0.5}
+            mouseRadius={0.6}
+          />
+        </div>
+      ) : (
+        <div className="fixed inset-0 z-0 pointer-events-none overflow-hidden" aria-hidden="true">
+          <CursorGrid
+            cellSize={70}
+            color="#6446ef"
+            radius={140}
+            falloff="smooth"
+            holdTime={400}
+            fadeDuration={800}
+            lineWidth={1.2}
+            maxOpacity={0.8}
+            fillOpacity={0}
+            gridOpacity={0.12}
+            cellRadius={0}
+            clickPulse={true}
+            pulseSpeed={600}
+          />
+        </div>
+      )}
 
       {/* Main Content Container */}
       <div className="relative z-10 flex flex-col flex-1">

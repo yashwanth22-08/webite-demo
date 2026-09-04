@@ -31,7 +31,7 @@ export const WhyWebcraft: React.FC = () => {
   };
 
   return (
-    <section id="why-us" className="relative py-24 sm:py-32 bg-[#050505]/75 backdrop-blur-[1px] border-t border-white/5">
+    <section id="why-us" className="relative py-24 sm:py-32 bg-transparent border-t border-white/10">
       {/* Background ambient light */}
       <div className="absolute top-1/3 right-1/4 w-[500px] h-[500px] bg-indigo-600/10 rounded-full blur-[140px] pointer-events-none" />
 
@@ -42,7 +42,7 @@ export const WhyWebcraft: React.FC = () => {
             <Award className="w-3.5 h-3.5 text-indigo-400" />
             <span>The WEBCRAFT Difference</span>
           </div>
-          <h2 className="text-3xl sm:text-5xl font-bold text-white font-['Space_Grotesk'] tracking-tight">
+          <h2 className="text-3xl sm:text-5xl font-bold text-white font-heading tracking-tight">
             Why High-Growth Startups & Creators Choose{' '}
             <GradientText
               colors={['#ffffff', '#818cf8', '#6366f1', '#c084fc', '#ffffff']}
@@ -69,7 +69,7 @@ export const WhyWebcraft: React.FC = () => {
                 <div className="w-12 h-12 rounded-2xl glass-pill flex items-center justify-center mb-5 group-hover:scale-105 transition-all text-indigo-400">
                   {getWhyIcon(item.icon)}
                 </div>
-                <h3 className="text-lg font-bold text-white mb-2.5 font-['Space_Grotesk'] group-hover:text-indigo-300 transition-colors">
+                <h3 className="text-lg font-bold text-white mb-2.5 font-heading group-hover:text-indigo-300 transition-colors">
                   {item.title}
                 </h3>
                 <p className="text-sm text-zinc-400 leading-relaxed font-light">
@@ -90,7 +90,7 @@ export const WhyWebcraft: React.FC = () => {
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-8 pb-6 border-b border-white/10">
             <div>
               <div className="text-[10px] font-bold uppercase tracking-[0.2em] text-indigo-400">Head-to-Head</div>
-              <h3 className="text-2xl font-bold text-white font-['Space_Grotesk']">
+              <h3 className="text-2xl font-bold text-white font-heading">
                 Traditional Agencies vs. WEBCRAFT
               </h3>
             </div>

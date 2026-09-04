@@ -245,7 +245,7 @@ export const UserDashboard: React.FC<UserDashboardProps> = ({ onNavigate }) => {
         <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-6 relative z-10">
           <div>
             <div className="flex items-center gap-3 mb-2 flex-wrap">
-              <h1 className="text-2xl sm:text-3xl font-bold font-['Space_Grotesk'] text-white">
+              <h1 className="text-2xl sm:text-3xl font-bold font-heading text-white">
                 Client Portal: {user?.name}
               </h1>
               {user?.role === 'admin' && (

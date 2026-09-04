@@ -61,7 +61,7 @@ export const Footer: React.FC = () => {
                 referrerPolicy="no-referrer"
               />
               <div>
-                <span className="font-extrabold text-2xl tracking-wider text-white font-['Space_Grotesk'] block leading-none">
+                <span className="font-extrabold text-2xl tracking-wider text-white font-heading block leading-none">
                   WEBCRAFT
                 </span>
                 <span className="text-[10px] uppercase font-mono tracking-[0.25em] text-indigo-400 block mt-1 font-semibold">
@@ -247,7 +247,7 @@ export const Footer: React.FC = () => {
               <X className="w-4 h-4" />
             </button>
 
-            <h3 className="text-xl font-bold text-white mb-4 font-['Space_Grotesk']">
+            <h3 className="text-xl font-bold text-white mb-4 font-heading">
               {legalModal === 'privacy' ? 'Privacy Policy' : 'Terms of Engagement'}
             </h3>
 

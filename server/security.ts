@@ -202,7 +202,7 @@ export function securityHeadersMiddleware(req: Request, res: Response, next: Nex
     "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; " +
     "font-src 'self' https://fonts.gstatic.com data:; " +
     "img-src 'self' data: https:; " +
-    "connect-src 'self'; " +
+    "connect-src 'self' ws: wss:; " +
     "frame-ancestors 'self' https://*.google.com https://*.run.app https://ai.studio;"
   );
 

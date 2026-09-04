@@ -48,7 +48,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onSelectServic
   });
 
   return (
-    <section id="services" className="relative py-24 sm:py-32 bg-[#050505]/75 backdrop-blur-[1px] border-t border-white/5">
+    <section id="services" className="relative py-24 sm:py-32 bg-transparent border-t border-white/10">
       {/* Background ambient light */}
       <div className="absolute top-1/2 left-0 w-96 h-96 bg-indigo-600/10 rounded-full blur-[140px] pointer-events-none" />
       <div className="absolute bottom-10 right-0 w-96 h-96 bg-purple-600/10 rounded-full blur-[140px] pointer-events-none" />
@@ -57,11 +57,11 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onSelectServic
         {/* Section Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
           <div className="max-w-2xl">
-            <div className="inline-flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.3em] text-indigo-400 mb-3 px-3 py-1 rounded-full bg-white/5 border border-white/10">
+            <div className="inline-flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.3em] text-indigo-400 mb-3 px-3 py-1 rounded-full glass-badge">
               <span className="w-1.5 h-1.5 rounded-full bg-indigo-400" />
               <span>Full-Stack Creative Capabilities</span>
             </div>
-            <h2 className="text-3xl sm:text-5xl font-bold text-white font-['Space_Grotesk'] tracking-tight">
+            <h2 className="text-3xl sm:text-5xl font-bold text-white font-heading tracking-tight">
               Crafted For Impact. <br />
               <GradientText
                 colors={['#ffffff', '#818cf8', '#6366f1', '#c084fc', '#ffffff']}
@@ -143,7 +143,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onSelectServic
                   </div>
 
                   {/* Title & Short Description */}
-                  <h3 className="text-xl font-bold text-white mb-2 font-['Space_Grotesk'] group-hover:text-indigo-300 transition-colors">
+                  <h3 className="text-xl font-bold text-white mb-2 font-heading group-hover:text-indigo-300 transition-colors">
                     {service.title}
                   </h3>
                   <p className="text-sm text-zinc-400 mb-6 leading-relaxed font-light">
@@ -197,7 +197,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onSelectServic
               <Sparkles className="w-3.5 h-3.5" />
               <span>Need a Custom Hybrid Package?</span>
             </div>
-            <div className="text-lg sm:text-xl font-bold text-white font-['Space_Grotesk']">
+            <div className="text-lg sm:text-xl font-bold text-white font-heading">
               Website Development + Ongoing Video Content Retainer
             </div>
             <p className="text-sm text-zinc-400 mt-1 max-w-xl font-light">
@@ -234,7 +234,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onSelectServic
                 <span className="text-[10px] uppercase font-bold tracking-[0.2em] text-zinc-400">
                   {activeModalService.category === 'web' ? 'Website Development' : 'Video Production'}
                 </span>
-                <h3 className="text-2xl font-bold text-white font-['Space_Grotesk']">
+                <h3 className="text-2xl font-bold text-white font-heading">
                   {activeModalService.title}
                 </h3>
               </div>

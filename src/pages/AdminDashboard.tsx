@@ -222,7 +222,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ onNavigate }) =>
                 <Sparkles className="w-3 h-3" /> WEBCRAFT Studio Master Console
               </span>
             </div>
-            <h1 className="text-2xl sm:text-3xl font-bold font-['Space_Grotesk'] text-white">
+            <h1 className="text-2xl sm:text-3xl font-bold font-heading text-white">
               Agency Administration
             </h1>
             <p className="text-xs text-zinc-400 mt-1">

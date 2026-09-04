@@ -111,7 +111,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onNavigate }) => {
                 referrerPolicy="no-referrer"
               />
             </div>
-            <h1 className="text-2xl sm:text-3xl font-bold font-['Space_Grotesk'] tracking-tight text-white">
+            <h1 className="text-2xl sm:text-3xl font-bold font-heading tracking-tight text-white">
               {is2FAStage ? 'Two-Factor Verification' : 'Welcome to WEBCRAFT'}
             </h1>
             <p className="mt-2 text-xs sm:text-sm text-zinc-400">

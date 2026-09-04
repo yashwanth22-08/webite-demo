@@ -72,7 +72,7 @@ export const VerifyEmailPage: React.FC<VerifyEmailPageProps> = ({ initialToken =
             {success ? <CheckCircle2 className="w-8 h-8 text-emerald-400" /> : <Mail className="w-7 h-7" />}
           </div>
 
-          <h1 className="text-2xl sm:text-3xl font-bold font-['Space_Grotesk'] tracking-tight text-white mb-2">
+          <h1 className="text-2xl sm:text-3xl font-bold font-heading tracking-tight text-white mb-2">
             {success ? 'Email Verified!' : 'Verify Email Address'}
           </h1>
           <p className="text-xs sm:text-sm text-zinc-400 mb-6">

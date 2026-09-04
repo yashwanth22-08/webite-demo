@@ -112,7 +112,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ prefilledService
   };
 
   return (
-    <section id="contact" className="relative py-24 sm:py-32 bg-[#050505]/75 backdrop-blur-[1px] border-t border-white/5">
+    <section id="contact" className="relative py-24 sm:py-32 bg-transparent border-t border-white/10">
       {/* Background ambient lighting */}
       <div className="absolute top-1/3 left-0 w-96 h-96 bg-indigo-600/10 rounded-full blur-[140px] pointer-events-none" />
       <div className="absolute bottom-1/4 right-0 w-96 h-96 bg-purple-600/10 rounded-full blur-[140px] pointer-events-none" />
@@ -124,7 +124,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ prefilledService
             <Sparkles className="w-3.5 h-3.5 text-indigo-400" />
             <span>Start Your Journey</span>
           </div>
-          <h2 className="text-3xl sm:text-5xl font-bold text-white font-['Space_Grotesk'] tracking-tight">
+          <h2 className="text-3xl sm:text-5xl font-bold text-white font-heading tracking-tight">
             Connect With{' '}
             <GradientText
               colors={['#ffffff', '#818cf8', '#6366f1', '#c084fc', '#ffffff']}
@@ -143,7 +143,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ prefilledService
           {/* Left Column: Official Contact Information Cards */}
           <div className="lg:col-span-5 space-y-6">
             <div className="p-6 sm:p-8 rounded-3xl glass-panel space-y-6 shadow-xl border border-white/15">
-              <h3 className="text-xl font-bold text-white font-['Space_Grotesk']">
+              <h3 className="text-xl font-bold text-white font-heading">
                 Official Studio Contacts
               </h3>
               <p className="text-xs text-zinc-400 font-light leading-relaxed">
@@ -255,7 +255,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ prefilledService
                     <CheckCircle2 className="w-8 h-8" />
                   </div>
                   <div>
-                    <h3 className="text-2xl font-bold text-white font-['Space_Grotesk'] mb-2">
+                    <h3 className="text-2xl font-bold text-white font-heading mb-2">
                       Enquiry Received by WEBCRAFT!
                     </h3>
                     <p className="text-sm text-zinc-300 max-w-md mx-auto leading-relaxed font-light">
@@ -308,7 +308,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ prefilledService
                 <form onSubmit={handleSubmit} className="space-y-5" id="webcraft-enquiry-form">
                   <div className="flex items-center justify-between pb-4 border-b border-white/10">
                     <div>
-                      <h3 className="text-xl font-bold text-white font-['Space_Grotesk']">
+                      <h3 className="text-xl font-bold text-white font-heading">
                         Project Brief & Enquiry
                       </h3>
                       <p className="text-xs text-zinc-400 mt-0.5 font-light">

@@ -48,7 +48,7 @@ export const ForgotPasswordPage: React.FC<ForgotPasswordPageProps> = ({ onNaviga
             <div className="inline-flex items-center justify-center w-12 h-12 rounded-xl bg-blue-600/20 border border-blue-500/30 text-blue-400 mb-4 shadow-lg shadow-blue-500/20">
               <KeyRound className="w-6 h-6" />
             </div>
-            <h1 className="text-2xl sm:text-3xl font-bold font-['Space_Grotesk'] tracking-tight text-white">
+            <h1 className="text-2xl sm:text-3xl font-bold font-heading tracking-tight text-white">
               Forgot Password
             </h1>
             <p className="mt-2 text-xs sm:text-sm text-zinc-400">

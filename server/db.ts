@@ -54,7 +54,12 @@ function saveDatabase(): void {
     const serialized = JSON.stringify(db, null, 2);
     const tempFile = `${DB_FILE}.${Date.now()}.${crypto.randomBytes(4).toString('hex')}.tmp`;
     fs.writeFileSync(tempFile, serialized, 'utf-8');
-    fs.renameSync(tempFile, DB_FILE);
+    try {
+      fs.renameSync(tempFile, DB_FILE);
+    } catch {
+      fs.copyFileSync(tempFile, DB_FILE);
+      try { fs.unlinkSync(tempFile); } catch {}
+    }
   } catch (error) {
     console.error('CRITICAL: Failed to persist database state to disk:', error);
   }

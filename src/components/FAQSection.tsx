@@ -10,7 +10,7 @@ export const FAQSection: React.FC = () => {
   };
 
   return (
-    <section className="relative py-20 sm:py-28 bg-[#050505]/75 backdrop-blur-[1px] border-t border-white/5">
+    <section className="relative py-20 sm:py-28 bg-transparent border-t border-white/10">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Header */}
         <div className="text-center mb-12">
@@ -18,7 +18,7 @@ export const FAQSection: React.FC = () => {
             <HelpCircle className="w-3.5 h-3.5 text-indigo-400" />
             <span>Got Questions?</span>
           </div>
-          <h2 className="text-3xl sm:text-4xl font-bold text-white font-['Space_Grotesk'] tracking-tight">
+          <h2 className="text-3xl sm:text-4xl font-bold text-white font-heading tracking-tight">
             Frequently Asked Questions.
           </h2>
           <p className="mt-3 text-sm text-zinc-400 font-light">
@@ -39,7 +39,7 @@ export const FAQSection: React.FC = () => {
                   onClick={() => toggleFAQ(index)}
                   className="w-full px-6 py-4.5 text-left flex items-center justify-between gap-4 cursor-pointer hover:bg-white/[0.04] transition-colors"
                 >
-                  <span className="text-base font-bold text-zinc-100 font-['Space_Grotesk']">
+                  <span className="text-base font-bold text-zinc-100 font-heading">
                     {faq.question}
                   </span>
                   <ChevronDown

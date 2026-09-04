@@ -3,91 +3,119 @@
 @layer base {
   :root {
     color-scheme: dark;
+    --font-heading: 'Sora', sans-serif;
+    --font-sans: 'Plus Jakarta Sans', sans-serif;
   }
   
   html {
     font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
     scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
   }
   
   body {
-    background-color: #050505;
-    color: #f3f4f6;
+    background-color: #030308;
+    color: #f1f5f9;
     overflow-x: hidden;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6, .font-heading, .font-display {
+    font-family: 'Sora', sans-serif !important;
+    letter-spacing: -0.02em;
+    color: #ffffff;
   }
 }
 
-/* Glassmorphism Theme System */
+.font-heading {
+  font-family: 'Sora', sans-serif !important;
+}
+
+.font-sans {
+  font-family: 'Plus Jakarta Sans', sans-serif !important;
+}
+
+/* Glassmorphism Ultra-Transparent Liquid Theme System */
 .glass-panel {
-  background: rgba(18, 18, 26, 0.55);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  box-shadow: 0 16px 40px 0 rgba(0, 0, 0, 0.45), inset 0 1px 0 0 rgba(255, 255, 255, 0.12);
+  background: rgba(10, 10, 20, 0.35) !important;
+  backdrop-filter: blur(24px) saturate(180%) !important;
+  -webkit-backdrop-filter: blur(24px) saturate(180%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.14) !important;
+  box-shadow: 0 20px 50px 0 rgba(0, 0, 0, 0.5), inset 0 1px 0 0 rgba(255, 255, 255, 0.2) !important;
 }
 
 .glass-card {
-  background: rgba(255, 255, 255, 0.025);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.5), inset 0 1px 0 0 rgba(255, 255, 255, 0.08);
-  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  background: rgba(255, 255, 255, 0.04) !important;
+  backdrop-filter: blur(20px) saturate(160%) !important;
+  -webkit-backdrop-filter: blur(20px) saturate(160%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  box-shadow: 0 12px 36px -10px rgba(0, 0, 0, 0.4), inset 0 1px 0 0 rgba(255, 255, 255, 0.16) !important;
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1) !important;
 }
 
 .glass-card:hover {
-  background: rgba(255, 255, 255, 0.05);
-  border-color: rgba(129, 140, 248, 0.3);
-  box-shadow: 0 20px 45px -10px rgba(0, 0, 0, 0.6), 0 0 25px -5px rgba(99, 102, 241, 0.15), inset 0 1px 0 0 rgba(255, 255, 255, 0.18);
-  transform: translateY(-2px);
+  background: rgba(255, 255, 255, 0.09) !important;
+  border-color: rgba(165, 180, 252, 0.5) !important;
+  box-shadow: 0 22px 48px -10px rgba(0, 0, 0, 0.5), 0 0 35px -5px rgba(99, 102, 241, 0.4), inset 0 1px 0 0 rgba(255, 255, 255, 0.35) !important;
+  transform: translateY(-3px) !important;
 }
 
 .glass-pill {
-  background: rgba(255, 255, 255, 0.04);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  box-shadow: 0 4px 20px 0 rgba(0, 0, 0, 0.25), inset 0 1px 0 0 rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.06) !important;
+  backdrop-filter: blur(16px) saturate(150%) !important;
+  -webkit-backdrop-filter: blur(16px) saturate(150%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.16) !important;
+  box-shadow: 0 4px 20px 0 rgba(0, 0, 0, 0.3), inset 0 1px 0 0 rgba(255, 255, 255, 0.22) !important;
 }
 
 .glass-input {
-  background: rgba(10, 10, 16, 0.6) !important;
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(255, 255, 255, 0.1) !important;
-  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.3);
-  transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+  background: rgba(8, 8, 16, 0.45) !important;
+  backdrop-filter: blur(20px) saturate(160%) !important;
+  -webkit-backdrop-filter: blur(20px) saturate(160%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.16) !important;
+  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.4) !important;
+  color: #ffffff !important;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease !important;
 }
 
 .glass-input:focus {
-  background: rgba(14, 14, 22, 0.8) !important;
-  border-color: rgba(99, 102, 241, 0.6) !important;
-  box-shadow: 0 0 20px rgba(99, 102, 241, 0.2), inset 0 2px 4px rgba(0, 0, 0, 0.3) !important;
+  background: rgba(12, 12, 24, 0.7) !important;
+  border-color: rgba(129, 140, 248, 0.8) !important;
+  box-shadow: 0 0 24px rgba(99, 102, 241, 0.4), inset 0 2px 6px rgba(0, 0, 0, 0.4) !important;
 }
 
 .glass-badge {
-  background: rgba(99, 102, 241, 0.1);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  border: 1px solid rgba(99, 102, 241, 0.25);
-  box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.15);
+  background: rgba(99, 102, 241, 0.18) !important;
+  backdrop-filter: blur(14px) !important;
+  -webkit-backdrop-filter: blur(14px) !important;
+  border: 1px solid rgba(165, 180, 252, 0.4) !important;
+  color: #c7d2fe !important;
+  box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.3) !important;
 }
 
-/* Custom Sleek Scrollbar */
+/* Custom Mobile Optimization & Sleek Scrollbar */
 ::-webkit-scrollbar {
-  width: 7px;
+  width: 6px;
 }
 
 ::-webkit-scrollbar-track {
-  background: #050505;
+  background: #030308;
 }
 
 ::-webkit-scrollbar-thumb {
   background: #1e1b4b;
   border-radius: 9999px;
-  border: 2px solid #050505;
+  border: 1px solid #030308;
 }
 
 ::-webkit-scrollbar-thumb:hover {
   background: #4f46e5;
+}
+
+/* Mobile Touch Optimization */
+@media (max-width: 640px) {
+  .glass-card {
+    backdrop-filter: blur(14px) saturate(150%) !important;
+    -webkit-backdrop-filter: blur(14px) saturate(150%) !important;
+  }
 }

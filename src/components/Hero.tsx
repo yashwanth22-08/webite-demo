@@ -63,7 +63,7 @@ export const Hero: React.FC<HeroProps> = ({ onStartProject, onViewWork }) => {
         </div>
 
         {/* Main Headline */}
-        <h1 className="text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tighter text-white font-['Space_Grotesk'] leading-[0.98] sm:leading-[0.95] max-w-5xl mb-6">
+        <h1 className="text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tighter text-white font-heading leading-[0.98] sm:leading-[0.95] max-w-5xl mb-6">
           WE BUILD <br />
           <GradientText
             colors={['#ffffff', '#818cf8', '#6366f1', '#c084fc', '#ffffff']}
@@ -199,7 +199,7 @@ export const Hero: React.FC<HeroProps> = ({ onStartProject, onViewWork }) => {
         <div className="w-full max-w-4xl grid grid-cols-2 sm:grid-cols-4 gap-4 mt-12 pt-8 border-t border-white/10">
           {COMPANY_INFO.stats.map((stat, i) => (
             <div key={i} className="text-center p-4 rounded-2xl glass-card">
-              <div className="text-2xl sm:text-3xl font-bold text-white font-['Space_Grotesk'] tracking-tight">
+              <div className="text-2xl sm:text-3xl font-bold text-white font-heading tracking-tight">
                 {stat.value}
               </div>
               <div className="text-xs font-semibold text-zinc-300 mt-1">

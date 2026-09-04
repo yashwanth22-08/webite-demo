@@ -31,7 +31,7 @@ export const ProcessSection: React.FC = () => {
   const currentStep = PROCESS_STEPS[activeStepIndex];
 
   return (
-    <section id="process" className="relative py-24 sm:py-32 bg-[#050505]/75 backdrop-blur-[1px] border-t border-white/5">
+    <section id="process" className="relative py-24 sm:py-32 bg-transparent border-t border-white/10">
       {/* Subtle ambient light */}
       <div className="absolute top-1/2 left-1/4 w-[500px] h-[500px] bg-indigo-600/10 rounded-full blur-[150px] pointer-events-none" />
 
@@ -42,7 +42,7 @@ export const ProcessSection: React.FC = () => {
             <Rocket className="w-3.5 h-3.5 text-indigo-400" />
             <span>Methodology</span>
           </div>
-          <h2 className="text-3xl sm:text-5xl font-bold text-white font-['Space_Grotesk'] tracking-tight">
+          <h2 className="text-3xl sm:text-5xl font-bold text-white font-heading tracking-tight">
             From Blank Canvas to{' '}
             <GradientText
               colors={['#ffffff', '#818cf8', '#6366f1', '#c084fc', '#ffffff']}
@@ -79,7 +79,7 @@ export const ProcessSection: React.FC = () => {
                     {getStepIcon(idx)}
                   </span>
                 </div>
-                <div className={`text-sm font-bold font-['Space_Grotesk'] leading-tight ${isActive ? 'text-white' : 'text-zinc-300'}`}>
+                <div className={`text-sm font-bold font-heading leading-tight ${isActive ? 'text-white' : 'text-zinc-300'}`}>
                   {step.title.split(' ')[0]}
                 </div>
                 <div className="text-[11px] text-zinc-500 mt-1 font-mono">
@@ -103,7 +103,7 @@ export const ProcessSection: React.FC = () => {
                   {currentStep.stepNumber}
                 </span>
                 <div>
-                  <h3 className="text-2xl sm:text-3xl font-bold text-white font-['Space_Grotesk']">
+                  <h3 className="text-2xl sm:text-3xl font-bold text-white font-heading">
                     {currentStep.title}
                   </h3>
                   <p className="text-xs sm:text-sm text-zinc-400 font-light">
@@ -145,7 +145,7 @@ export const ProcessSection: React.FC = () => {
                 </div>
 
                 <div className="p-4 rounded-xl glass-pill">
-                  <div className="flex items-center gap-2 text-white font-bold text-sm mb-1 font-['Space_Grotesk']">
+                  <div className="flex items-center gap-2 text-white font-bold text-sm mb-1 font-heading">
                     <FileCheck2 className="w-4 h-4 text-indigo-400" />
                     <span>Tangible Deliverable:</span>
                   </div>

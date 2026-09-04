@@ -5,7 +5,7 @@ import GradientText from './GradientText';
 
 export const TestimonialsSection: React.FC = () => {
   return (
-    <section id="about" className="relative py-24 sm:py-32 bg-[#050505]/75 backdrop-blur-[1px] border-t border-white/5">
+    <section id="about" className="relative py-24 sm:py-32 bg-transparent border-t border-white/10">
       {/* Background ambient lighting */}
       <div className="absolute top-1/2 right-1/4 w-96 h-96 bg-indigo-600/10 rounded-full blur-[140px] pointer-events-none" />
 
@@ -16,7 +16,7 @@ export const TestimonialsSection: React.FC = () => {
             <Sparkles className="w-3.5 h-3.5 text-indigo-400" />
             <span>Client Experiences</span>
           </div>
-          <h2 className="text-3xl sm:text-5xl font-bold text-white font-['Space_Grotesk'] tracking-tight">
+          <h2 className="text-3xl sm:text-5xl font-bold text-white font-heading tracking-tight">
             Trusted By{' '}
             <GradientText
               colors={['#ffffff', '#818cf8', '#6366f1', '#c084fc', '#ffffff']}
@@ -73,7 +73,7 @@ export const TestimonialsSection: React.FC = () => {
                     className="w-11 h-11 rounded-full object-cover border border-white/15"
                   />
                   <div>
-                    <div className="text-sm font-bold text-white font-['Space_Grotesk']">
+                    <div className="text-sm font-bold text-white font-heading">
                       {test.name}
                     </div>
                     <div className="text-xs text-zinc-400 font-light">

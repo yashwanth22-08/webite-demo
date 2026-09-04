@@ -9,7 +9,7 @@ interface CTASectionProps {
 
 export const CTASection: React.FC<CTASectionProps> = ({ onOpenEnquiry }) => {
   return (
-    <section className="relative py-20 sm:py-28 bg-[#050505]/75 backdrop-blur-[1px] overflow-hidden border-t border-white/5">
+    <section className="relative py-20 sm:py-28 bg-transparent overflow-hidden border-t border-white/10">
       {/* Dynamic background glow */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[300px] bg-indigo-600/15 rounded-full blur-[140px] pointer-events-none" />
 
@@ -24,7 +24,7 @@ export const CTASection: React.FC<CTASectionProps> = ({ onOpenEnquiry }) => {
             </div>
 
             {/* Powerful Headline */}
-            <h2 className="text-3xl sm:text-5xl lg:text-6xl font-bold text-white font-['Space_Grotesk'] tracking-tight mb-6 max-w-2xl mx-auto leading-tight">
+            <h2 className="text-3xl sm:text-5xl lg:text-6xl font-bold text-white font-heading tracking-tight mb-6 max-w-2xl mx-auto leading-tight">
               Have an idea? <br />
               <GradientText
                 colors={['#ffffff', '#a5b4fc', '#6366f1', '#c084fc', '#ffffff']}

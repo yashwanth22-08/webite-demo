@@ -6,7 +6,7 @@
       "passwordHash": "$2b$12$Ut2IzMgBZmD6a/Es8nn/ve6XhsNzNhK7sQnH2zev/jDxWQUA7jPGW",
       "emailVerified": true,
       "role": "admin",
-      "lastLoginAt": "2026-09-04T11:19:31.312Z",
+      "lastLoginAt": "2026-09-04T13:31:19.346Z",
       "twoFactorEnabled": false,
       "twoFactorSecret": null,
       "twoFactorRecoveryCodes": [],
@@ -58,11 +58,30 @@
       "id": "143b8bb261c472f3064af90e5420b4c8e64f8ef40be88851e4528013998e0867",
       "createdAt": "2026-09-04T11:19:32.219Z",
       "lastActiveAt": "2026-09-04T11:19:32.219Z"
+    },
+    {
+      "userId": "be1ccf41-6f3b-4fe1-a95e-48bbe637854b",
+      "expiresAt": "2026-09-11T13:31:19.351Z",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36",
+      "ipAddress": "127.0.0.1",
+      "id": "e42a38767fc741d5fb856f47e6c2fe571ac25da9b97a2cd791845da45ca8c9a5",
+      "createdAt": "2026-09-04T13:31:19.352Z",
+      "lastActiveAt": "2026-09-04T13:31:30.310Z"
     }
   ],
   "tokens": [],
   "enquiries": [],
   "auditLogs": [
+    {
+      "id": "686e0222-3c9d-40d8-a24c-b25ea640851c",
+      "userId": "be1ccf41-6f3b-4fe1-a95e-48bbe637854b",
+      "userEmail": "admin@webcraft.studio",
+      "eventType": "LOGIN_SUCCESS",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36",
+      "details": "User logged in successfully (Session ID: e42a3876...)",
+      "createdAt": "2026-09-04T13:31:19.356Z"
+    },
     {
       "id": "af9ac40a-e61e-4e96-a688-74d457595bc4",
       "userId": "client-demo-id-webcraft-2026",

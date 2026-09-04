@@ -58,7 +58,7 @@ export const PortfolioSection: React.FC<PortfolioSectionProps> = ({ onStartProje
   };
 
   return (
-    <section id="work" className="relative py-24 sm:py-32 bg-[#050505]/75 backdrop-blur-[1px] border-t border-white/5">
+    <section id="work" className="relative py-24 sm:py-32 bg-transparent border-t border-white/10">
       {/* Background ambient lighting */}
       <div className="absolute top-1/4 left-1/3 w-[600px] h-[600px] bg-indigo-600/10 rounded-full blur-[160px] pointer-events-none" />
       <div className="absolute bottom-10 right-10 w-96 h-96 bg-purple-600/10 rounded-full blur-[140px] pointer-events-none" />
@@ -71,7 +71,7 @@ export const PortfolioSection: React.FC<PortfolioSectionProps> = ({ onStartProje
               <Sparkles className="w-3.5 h-3.5 text-indigo-400" />
               <span>Selected Case Studies</span>
             </div>
-            <h2 className="text-3xl sm:text-5xl font-bold text-white font-['Space_Grotesk'] tracking-tight">
+            <h2 className="text-3xl sm:text-5xl font-bold text-white font-heading tracking-tight">
               Crafted Work That <br />
               <GradientText
                 colors={['#ffffff', '#a5b4fc', '#6366f1', '#e879f9', '#ffffff']}
@@ -167,7 +167,7 @@ export const PortfolioSection: React.FC<PortfolioSectionProps> = ({ onStartProje
                     <div className="text-xs font-mono text-indigo-400 mb-1 uppercase tracking-wider">
                       {project.client}
                     </div>
-                    <h3 className="text-xl font-bold text-white font-['Space_Grotesk'] group-hover:text-indigo-300 transition-colors mb-2">
+                    <h3 className="text-xl font-bold text-white font-heading group-hover:text-indigo-300 transition-colors mb-2">
                       {project.title}
                     </h3>
                     <p className="text-xs text-zinc-400 line-clamp-2 leading-relaxed mb-4 font-light">
@@ -211,7 +211,7 @@ export const PortfolioSection: React.FC<PortfolioSectionProps> = ({ onStartProje
                   {activeProject.client}
                 </span>
                 <span className="text-zinc-600">|</span>
-                <span className="text-sm font-bold text-white font-['Space_Grotesk']">
+                <span className="text-sm font-bold text-white font-heading">
                   {activeProject.title}
                 </span>
               </div>
@@ -330,7 +330,7 @@ export const PortfolioSection: React.FC<PortfolioSectionProps> = ({ onStartProje
               {/* Project Deep Dive Details */}
               <div className="grid grid-cols-1 md:grid-cols-3 gap-6 pt-2">
                 <div className="md:col-span-2">
-                  <h4 className="text-base font-bold text-white mb-2 font-['Space_Grotesk']">
+                  <h4 className="text-base font-bold text-white mb-2 font-heading">
                     Case Study Overview
                   </h4>
                   <p className="text-sm text-zinc-300 leading-relaxed mb-4 font-light">
@@ -352,7 +352,7 @@ export const PortfolioSection: React.FC<PortfolioSectionProps> = ({ onStartProje
                 <div className="space-y-4 p-5 rounded-2xl glass-card self-start">
                   <div>
                     <div className="text-[10px] text-zinc-400 uppercase font-bold tracking-wider">Key Outcome</div>
-                    <div className="text-xl font-bold text-indigo-300 font-['Space_Grotesk'] mt-0.5">
+                    <div className="text-xl font-bold text-indigo-300 font-heading mt-0.5">
                       {activeProject.impactMetric}
                     </div>
                   </div>
