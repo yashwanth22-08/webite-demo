@@ -1,0 +1,107 @@
+{
+  "users": [
+    {
+      "name": "WEBCRAFT Admin",
+      "email": "admin@webcraft.studio",
+      "passwordHash": "$2b$12$Ut2IzMgBZmD6a/Es8nn/ve6XhsNzNhK7sQnH2zev/jDxWQUA7jPGW",
+      "emailVerified": true,
+      "role": "admin",
+      "lastLoginAt": "2026-09-04T11:19:31.312Z",
+      "twoFactorEnabled": false,
+      "twoFactorSecret": null,
+      "twoFactorRecoveryCodes": [],
+      "id": "be1ccf41-6f3b-4fe1-a95e-48bbe637854b",
+      "createdAt": "2026-09-04T11:06:20.009Z",
+      "failedLoginAttempts": 0,
+      "lockedUntil": null
+    },
+    {
+      "name": "Alex Vance (Client Demo)",
+      "email": "client@webcraft.studio",
+      "passwordHash": "$2b$12$92lmK18daud96L8cDzfWnOXGKEikEYmL6AvLUAgeDMJE31mJpnNrm",
+      "emailVerified": true,
+      "role": "user",
+      "lastLoginAt": "2026-09-04T11:19:32.219Z",
+      "twoFactorEnabled": false,
+      "twoFactorSecret": null,
+      "twoFactorRecoveryCodes": [],
+      "id": "client-demo-id-webcraft-2026",
+      "createdAt": "2026-09-04T11:15:00.000Z",
+      "failedLoginAttempts": 0,
+      "lockedUntil": null
+    }
+  ],
+  "sessions": [
+    {
+      "userId": "be1ccf41-6f3b-4fe1-a95e-48bbe637854b",
+      "expiresAt": "2026-09-05T11:11:06.391Z",
+      "userAgent": "node",
+      "ipAddress": "127.0.0.1",
+      "id": "60f89dcc5bc2f4c82726276de3f787bda38caf94862cb21a01583af8d25446d5",
+      "createdAt": "2026-09-04T11:11:06.391Z",
+      "lastActiveAt": "2026-09-04T11:11:06.391Z"
+    },
+    {
+      "userId": "be1ccf41-6f3b-4fe1-a95e-48bbe637854b",
+      "expiresAt": "2026-09-05T11:19:31.312Z",
+      "userAgent": "node",
+      "ipAddress": "127.0.0.1",
+      "id": "d779d73effb963463e1776172bdf61a08bd8bb445954c593b0f7d01150452b88",
+      "createdAt": "2026-09-04T11:19:31.313Z",
+      "lastActiveAt": "2026-09-04T11:19:31.313Z"
+    },
+    {
+      "userId": "client-demo-id-webcraft-2026",
+      "expiresAt": "2026-09-05T11:19:32.219Z",
+      "userAgent": "node",
+      "ipAddress": "127.0.0.1",
+      "id": "143b8bb261c472f3064af90e5420b4c8e64f8ef40be88851e4528013998e0867",
+      "createdAt": "2026-09-04T11:19:32.219Z",
+      "lastActiveAt": "2026-09-04T11:19:32.219Z"
+    }
+  ],
+  "tokens": [],
+  "enquiries": [],
+  "auditLogs": [
+    {
+      "id": "af9ac40a-e61e-4e96-a688-74d457595bc4",
+      "userId": "client-demo-id-webcraft-2026",
+      "userEmail": "client@webcraft.studio",
+      "eventType": "LOGIN_SUCCESS",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "node",
+      "details": "User logged in successfully (Session ID: 143b8bb2...)",
+      "createdAt": "2026-09-04T11:19:32.219Z"
+    },
+    {
+      "id": "2c3fd580-d627-42ee-b292-1eb0583fb001",
+      "userId": "be1ccf41-6f3b-4fe1-a95e-48bbe637854b",
+      "userEmail": "admin@webcraft.studio",
+      "eventType": "LOGIN_SUCCESS",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "node",
+      "details": "User logged in successfully (Session ID: d779d73e...)",
+      "createdAt": "2026-09-04T11:19:31.314Z"
+    },
+    {
+      "id": "a8ec54c6-4afd-4dc7-a9e4-3b127ad1aa0b",
+      "userId": "be1ccf41-6f3b-4fe1-a95e-48bbe637854b",
+      "userEmail": "admin@webcraft.studio",
+      "eventType": "LOGIN_SUCCESS",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "node",
+      "details": "User logged in successfully (Session ID: 60f89dcc...)",
+      "createdAt": "2026-09-04T11:11:06.392Z"
+    },
+    {
+      "id": "a10aeb3f-c232-4e93-8c00-dbad562c3ef1",
+      "userId": "be1ccf41-6f3b-4fe1-a95e-48bbe637854b",
+      "userEmail": "admin@webcraft.studio",
+      "eventType": "SYSTEM_INITIAL_ADMIN_PROVISIONED",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "System Seed Initializer",
+      "details": "Provisioned initial administrator account with email: admin@webcraft.studio",
+      "createdAt": "2026-09-04T11:06:20.009Z"
+    }
+  ]
+}
